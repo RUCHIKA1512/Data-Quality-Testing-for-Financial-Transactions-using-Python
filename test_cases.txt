@@ -1,0 +1,14 @@
+Test Case 1: Check missing values
+Expected: No missing values
+
+Test Case 2: Check duplicates
+Expected: No duplicate records
+
+Test Case 3: Validate transaction amount
+Expected: Amount > 0
+
+Test Case 4: Validate fraud column
+Expected: Only 0 and 1 values
+
+Test Case 5: Validate transaction type
+Expected: No empty values
